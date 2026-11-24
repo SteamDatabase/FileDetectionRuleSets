@@ -1,0 +1,6 @@
+/Managed/Unity.Private.Scripting.dll
+Game.app/Contents/Resources/Data/Managed/Unity.Private.Scripting.dll
+Game_Data/Managed/Unity.Private.Scripting.dll
+Managed/Unity.Private.Scripting.dll
+My project (1)_Data/Managed/Unity.Private.Scripting.dll
+Sub/Folder/Game_Data/Managed/Unity.Private.Scripting.dll
