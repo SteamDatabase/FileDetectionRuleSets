@@ -1,0 +1,4 @@
+sds_retail/audio/audio_en.sds
+Mafia Definitive Edition/sds_retail/city/city.dat
+Scotch_release.exe
+bin/Scotch_Master.exe
