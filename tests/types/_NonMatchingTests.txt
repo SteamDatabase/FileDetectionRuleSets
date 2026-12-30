@@ -779,6 +779,10 @@ snd_whatever.oggf
 snd_a.oggf
 sub/folder/snd_whatever.oggf
 sub/folder/snd_a.oggf
+sds_retailx/audio.sds
+notscotch_build.exe
+Scotch.exe
+audio.sds
 snd_whatever.ogg
 asnd_a.ogg
 sub/folder/asnd_whatever.ogg
